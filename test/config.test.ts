@@ -40,4 +40,6 @@ test("reviewedPaths : les traductions de tous les jeux du dépôt et le fichier 
   assert.ok(paths.has("app/i18n/fr/app.json") && paths.has("app/i18n/de/expo.json"));
   assert.ok(!paths.has("service_bff/src/locales/fr.json"), "un autre dépôt");
   assert.ok(!paths.has("app/i18n/en/app.json"), "une langue non configurée");
+  const lift = reviewedPaths("basquiat-co/lift-agentic-service");
+  assert.ok(lift.has("service_bff/src/locales/fr.json") && lift.has("service_bff/src/locales/staff/de.json"));
 });

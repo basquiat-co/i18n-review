@@ -16,6 +16,7 @@ export const SETS: FileSet[] = [
   { id: "service", repo: "basquiat-co/basquiat-service", label: "Service (messages)", path: "basquiat_service/i18n/lang/{lang}.json", langs: ["fr", "de"], source: "fr" },
   { id: "salary-simulator", repo: "basquiat-co/basquiat-service", label: "Simulateur de salaire", path: "basquiat_service/salary/static/salary_simulator/i18n/{lang}.json", langs: ["fr", "en", "de", "it", "pt", "ar", "cn"], source: "fr" },
   { id: "bff", repo: "basquiat-co/lift-agentic-service", label: "Lift (BFF)", path: "service_bff/src/locales/{lang}.json", langs: ["fr", "en", "de"], source: "fr" },
+  { id: "bff-staff", repo: "basquiat-co/lift-agentic-service", label: "Lift — espace staff (bêta)", path: "service_bff/src/locales/staff/{lang}.json", langs: ["fr", "en", "de"], source: "fr" },
 ];
 
 export const REVIEW_FILE = ".i18n-review.json";
